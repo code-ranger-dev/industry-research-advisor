@@ -1,13 +1,21 @@
 # industry-research-advisor
 
-> 出口市场情报 —— 免费开源 Agent 技能包，来源：Davy 一人公司自动化工厂产品库。
+> Export Market Intelligence — an Agent skill package compliant with the `SKILL.md` specification.
 
-出口市场情报四段结构：买家图谱 / 竞争格局 / 准入门槛 / 报价区间与进入建议；每个数字带证据等级，无来源不写。
+Export market research report: buyer map, competitive landscape, entry barriers, and price band with entry advice. Every figure carries an evidence grade; no unsourced numbers.
 
-## 用法
+## What this skill does
 
-把 `SKILL.md` 作为技能定义导入支持 SKILL.md 规范的 Agent，按其说明调用。完整能力与边界见 [SKILL.md](SKILL.md)。
+Export market research report: buyer map, competitive landscape, entry barriers, and price band with entry advice. Every figure carries an evidence grade; no unsourced numbers.
 
-## 许可
+## Usage
 
-MIT。本仓库仅对应免费开源钩子 `industry-research-advisor`；不对应、不修改 SH 按次付费件 `industry-research-advisor-pay`。
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
+
+## About
+
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
+
+---
+
+See [SKILL.md](SKILL.md) for the full capability description.
